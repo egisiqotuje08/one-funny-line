@@ -8,13 +8,13 @@ One short funny line for the [make.fun bounty "One Funny Line"](https://make.fun
 
 ## The entry
 
-> I named my houseplant Kevin. Kevin left.
+> The cemetery sent my receipt — 'Plot x1, $4,800' — with a button that said 'Buy Again.'
 
-40 characters, one line. A tender, specific setup — naming a houseplant — then a two-word payoff: the plant didn't die, it walked out. The reader completes the breakup themselves, and nothing in the line explains its own joke.
+87 characters, one line. The receipt plants a solemn purchase; the payoff applies e-commerce reorder logic to a grave plot — cheerful checkout language where it least belongs, landing on the final two words.
 
 ## How it was chosen
 
-**Revision (1 Dec 2026):** the first entry — "I asked my GPS for the scenic route. It took me past my ex's house." (67 characters) — was held after pre-judge failed 0W-3L against the real judge model: familiar GPS setup, predictable twist. This revision wrote 10 fresh candidates (no GPS, route, ex, Wi-Fi, password, meeting, printer, or spilled-coffee formats) and scored each 1–5 against the judge's five criteria in order (genuinely funny setup + payoff, surprise, freshness, economy, sounds right out loud). The winner scored 23/25; runners-up were "I asked my smartwatch how I slept. It said, 'Next question.'" (22/25) and "My calendar reminded me to relax. I scheduled it for next month." (21/25). The full score table is in `main.ts`.
+**Revision 2 (1 Dec 2026):** the first entry — "I asked my GPS for the scenic route. It took me past my ex's house." (67 characters) — was held after pre-judge failed 0W-3L against the real judge model, and the second — "I named my houseplant Kevin. Kevin left." (40 characters) — was held after pre-judge failed 1W-2L. This revision ran three builder rounds (41 candidates), pre-judging every finalist head-to-head against three cross-genre rank-1 reference lines with the real judge model. The judge punished every pun whose pivot the setup telegraphs and rewarded vivid concrete detail, dark stakes, and a turn reframed from a domain the setup never hints at. The winner scored 24/25 in builder scoring and finished pre-judge 15W-9L with margin +22 over 24 duels — 8W-0L against the groan-off rank-1 that beat the previous entry, 5W-3L against the make-the-ai-judge-laugh rank-1, 2W-6L against the office-jokes rank-1. The full pre-judge record is summarized in `main.ts`.
 
 ## Run it
 
