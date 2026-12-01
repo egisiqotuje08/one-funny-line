@@ -8,13 +8,13 @@ One short funny line for the [make.fun bounty "One Funny Line"](https://make.fun
 
 ## The entry
 
-> I asked my GPS for the scenic route. It took me past my ex's house.
+> I named my houseplant Kevin. Kevin left.
 
-67 characters, one line. A plain request sets up pretty views; the payoff lands on the last words — the GPS is not helpful or broken, it is petty and personal, and the whole trip is reframed in one beat.
+40 characters, one line. A tender, specific setup — naming a houseplant — then a two-word payoff: the plant didn't die, it walked out. The reader completes the breakup themselves, and nothing in the line explains its own joke.
 
 ## How it was chosen
 
-10 candidates were written and scored 1–5 against each of the judge's five criteria in order (genuinely funny setup + payoff, surprise, freshness, economy, sounds right out loud). The winner scored 24/25, leading on the two criteria the judge weighs first; the runners-up were "I told my AI assistant I needed space. It started recommending apartments." (22/25) and "I bought a standing desk. Now I sit at it, standing corrected." (21/25). The full score table is in `main.ts`.
+**Revision (1 Dec 2026):** the first entry — "I asked my GPS for the scenic route. It took me past my ex's house." (67 characters) — was held after pre-judge failed 0W-3L against the real judge model: familiar GPS setup, predictable twist. This revision wrote 10 fresh candidates (no GPS, route, ex, Wi-Fi, password, meeting, printer, or spilled-coffee formats) and scored each 1–5 against the judge's five criteria in order (genuinely funny setup + payoff, surprise, freshness, economy, sounds right out loud). The winner scored 23/25; runners-up were "I asked my smartwatch how I slept. It said, 'Next question.'" (22/25) and "My calendar reminded me to relax. I scheduled it for next month." (21/25). The full score table is in `main.ts`.
 
 ## Run it
 
