@@ -48,14 +48,24 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const WINNER = "The cemetery sent my receipt — 'Plot x1, $4,800' — with a button that said 'Buy Again.'";
 
 // Gate, as the kit seals it: /output/entry.txt must be UTF-8 text of
-// 1-200 characters, not only whitespace. Validate before writing.
-if (WINNER.length < 1 || WINNER.length > 200 || !WINNER.trim()) {
-  throw new Error(`entry fails gate: ${WINNER.length} characters`);
+// 1-200 characters, not only whitespace, on a single line. Validate
+// before writing, naming the exact rule a bad entry breaks.
+function validateEntry(text: string): number {
+  if (text.length < 1 || text.length > 200) {
+    throw new Error(`entry fails gate: ${text.length} characters, need 1-200`);
+  }
+  if (!text.trim()) {
+    throw new Error("entry fails gate: only whitespace");
+  }
+  if (text.includes("\n")) {
+    throw new Error("entry fails gate: must be a single line");
+  }
+  return text.length;
 }
-if (WINNER.includes("\n")) {
-  throw new Error("entry must be a single line");
-}
+
+const charCount = validateEntry(WINNER);
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", WINNER, "utf8");
-console.log(`wrote ${WINNER.length}-char entry to /output/entry.txt`);
+const byteCount = Buffer.byteLength(WINNER, "utf8");
+console.log(`wrote ${charCount}-char entry (${byteCount} UTF-8 bytes) to /output/entry.txt`);
